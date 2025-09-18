@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact - NoIrBleed</title>
+    <link rel="stylesheet" href="Style.css" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="header">
+      <nav class="nav">
+        <a href="index.html" class="logo"
+          >No<span class="highlight">I</span>rBleed</a
+        >
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="shop.html">Shop</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+        <div class="nav-right">
+          <input
+            type="text"
+            class="search-box"
+            placeholder="Search products..."
+            id="searchBox"
+          />
+          <button class="cart-icon" onclick="toggleCart()">
+            🛒
+            <span class="cart-count" id="cartCount">0</span>
+          </button>
+          <button class="mobile-menu">☰</button>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Contact Hero Section -->
+    <section class="contact-hero">
+      <div class="contact-hero-content">
+        <h1>Get In <span class="accent">Touch</span></h1>
+        <p>Questions, collaborations, or just want to say hi? We're here for you.</p>
+      </div>
+    </section>
+
+    <!-- Contact Main Section -->
+    <section class="contact-main">
+      <div class="container">
+        <div class="contact-content">
+          <!-- Contact Form -->
+          <div class="contact-form-section">
+            <h2>Send us a Message</h2>
+            <form class="contact-form" id="contactForm">
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="firstName">First Name *</label>
+                  <input type="text" id="firstName" name="firstName" required>
+                </div>
+                <div class="form-group">
+                  <label for="lastName">Last Name *</label>
+                  <input type="text" id="lastName" name="lastName" required>
+                </div>
+              </div>
+              
+              <div class="form-group">
+                <label for="email">Email Address *</label>
+                <input type="email" id="email" name="email" required>
+              </div>
+              
+              <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone">
+              </div>
+              
+              <div class="form-group">
+                <label for="subject">Subject *</label>
+                <select id="subject" name="subject" required>
+                  <option value="">Choose a subject</option>
+                  <option value="general">General Inquiry</option>
+                  <option value="order">Order Support</option>
+                  <option value="returns">Returns & Exchanges</option>
+                  <option value="collaboration">Artist Collaboration</option>
+                  <option value="wholesale">Wholesale Inquiry</option>
+                  <option value="press">Press & Media</option>
+                  <option value="feedback">Feedback</option>
+                </select>
+              </div>
+              
+              <div class="form-group">
+                <label for="orderNumber">Order Number (if applicable)</label>
+                <input type="text" id="orderNumber" name="orderNumber" placeholder="#NB-2025-XXXX">
+              </div>
+              
+              <div class="form-group">
+                <label for="message">Message *</label>
+                <textarea id="message" name="message" rows="6" placeholder="Tell us what's on your mind..." required></textarea>
+              </div>
+              
+              <div class="form-group checkbox-group">
+                <label class="checkbox-label">
+                  <input type="checkbox" name="newsletter" value="yes">
+                  <span class="checkmark"></span>
+                  Subscribe to our newsletter for latest drops and exclusive offers
+                </label>
+              </div>
+              
+              <button type="submit" class="submit-btn">
+                Send Message 📤
+              </button>
+            </form>
+          </div>
+
+          <!-- Contact Information -->
+          <div class="contact-info-section">
+            <h2>Contact Information</h2>
+            
+            <div class="contact-methods">
+              <div class="contact-method">
+                <div class="method-icon">📧</div>
+                <div class="method-info">
+                  <h4>Email Us</h4>
+                  <p>info@noirbleed.com</p>
+                  <p>We typically respond within 24 hours</p>
+                </div>
+              </div>
+              
+              <div class="contact-method">
+                <div class="method-icon">📞</div>
+                <div class="method-info">
+                  <h4>Call Us</h4>
+                  <p>+1 (555) 123-4567</p>
+                  <p>Mon-Fri: 9AM-6PM EST</p>
+                </div>
+              </div>
+              
+              <div class="contact-method">
+                <div class="method-icon">📍</div>
+                <div class="method-info">
+                  <h4>Visit Our Studio</h4>
+                  <p>123 Street Art Boulevard<br>Creative District<br>New York, NY 10001</p>
+                </div>
+              </div>
+              
+              <div class="contact-method">
+                <div class="method-icon">💬</div>
+                <div class="method-info">
+                  <h4>Live Chat</h4>
+                  <p>Available on our website</p>
+                  <p>Mon-Fri: 9AM-6PM EST</p>
+                  <button class="chat-btn" onclick="openLiveChat()">Start Chat</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Social Media -->
+            <div class="social-section">
+              <h3>Follow the Movement</h3>
+              <div class="social-links">
+                <a href="#" class="social-link instagram">
+                  <span class="social-icon">📷</span>
+                  <div class="social-info">
+                    <h4>Instagram</h4>
+                    <p>@noirbleed</p>
+                  </div>
+                </a>
+                
+                <a href="#" class="social-link twitter">
+                  <span class="social-icon">🐦</span>
+                  <div class="social-info">
+                    <h4>Twitter</h4>
+                    <p>@noirbleed</p>
+                  </div>
+                </a>
+                
+                <a href="#" class="social-link facebook">
+                  <span class="social-icon">📘</span>
+                  <div class="social-info">
+                    <h4>Facebook</h4>
+                    <p>/noirbleed</p>
+                  </div>
+                </a>
+                
+                <a href="#" class="social-link tiktok">
+                  <span class="social-icon">🎵</span>
+                  <div class="social-info">
+                    <h4>TikTok</h4>
+                    <p>@noirbleed</p>
+                  </div>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+      <div class="container">
+        <h2 class="section-title">Frequently Asked Questions</h2>
+        <div class="faq-grid">
+          <div class="faq-category">
+            <h3>Orders & Shipping</h3>
+            <div class="faq-items">
+              <div class="faq-item">
+                <div class="faq-question" onclick="toggleFaq(this)">
+                  <span>What's your return policy?</span>
+                  <span class="faq-toggle">+</span>
+                </div>
+                <div class="faq-answer">
+                  <p>We offer a 30-day return policy for unworn items in original condition. Returns are free, and we'll provide a prepaid shipping label.</p>
+                </div>
+              </div>
+              
+              <div class="faq-item">
+                <div class="faq-question" onclick="toggleFaq(this)">
+                  <span>Can I exchange for a different size?</span>
+                  <span class="faq-toggle">+</span>
+                </div>
+                <div class="faq-answer">
+                  <p>Yes! We offer free size exchanges within 30 days. Just make sure the item is unworn and in original condition.</p>
+                </div>
+              </div>
+              
+              <div class="faq-item">
+                <div class="faq-question" onclick="toggleFaq(this)">
+                  <span>How long do refunds take?</span>
+                  <span class="faq-toggle">+</span>
+                </div>
+                <div class="faq-answer">
+                  <p>Once we receive your return, refunds are processed within 3-5 business days. It may take an additional 5-7 days to appear on your statement.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="map-section">
+      <div class="container">
+        <h2 class="section-title">Visit Our Studio</h2>
+        <div class="map-container">
+          <div class="map-placeholder">
+            <div class="map-content">
+              <div class="map-icon">🗺️</div>
+              <h3>NoIrBleed Studio</h3>
+              <p>123 Street Art Boulevard<br>Creative District<br>New York, NY 10001</p>
+              <div class="map-actions">
+                <button class="map-btn" onclick="openDirections()">Get Directions</button>
+                <button class="map-btn" onclick="scheduleVisit()">Schedule Visit</button>
+              </div>
+            </div>
+          </div>
+          <div class="location-info">
+            <h3>Studio Hours</h3>
+            <div class="hours-list">
+              <div class="hours-item">
+                <span>Monday - Friday</span>
+                <span>9:00 AM - 6:00 PM</span>
+              </div>
+              <div class="hours-item">
+                <span>Saturday</span>
+                <span>10:00 AM - 4:00 PM</span>
+              </div>
+              <div class="hours-item">
+                <span>Sunday</span>
+                <span>Closed</span>
+              </div>
+            </div>
+            
+            <div class="location-features">
+              <h4>What to Expect</h4>
+              <ul>
+                <li>✓ Exclusive studio-only designs</li>
+                <li>✓ Meet our design team</li>
+                <li>✓ Custom fitting service</li>
+                <li>✓ Artist collaboration space</li>
+                <li>✓ Limited edition previews</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Support Options -->
+    <section class="support-section">
+      <div class="container">
+        <h2 class="section-title">Need Immediate Help?</h2>
+        <div class="support-grid">
+          <div class="support-card">
+            <div class="support-icon">🔍</div>
+            <h3>Order Tracking</h3>
+            <p>Track your order status and delivery updates in real-time.</p>
+            <button class="support-btn" onclick="trackOrder()">Track Order</button>
+          </div>
+          
+          <div class="support-card">
+            <div class="support-icon">↩️</div>
+            <h3>Returns & Exchanges</h3>
+            <p>Start a return or exchange process quickly and easily.</p>
+            <button class="support-btn" onclick="startReturn()">Start Return</button>
+          </div>
+          
+          <div class="support-card">
+            <div class="support-icon">📏</div>
+            <h3>Size Guide</h3>
+            <p>Find your perfect fit with our comprehensive sizing charts.</p>
+            <button class="support-btn" onclick="viewSizeGuide()">View Guide</button>
+          </div>
+          
+          <div class="support-card">
+            <div class="support-icon">❓</div>
+            <h3>Help Center</h3>
+            <p>Browse our knowledge base for instant answers to common questions.</p>
+            <button class="support-btn" onclick="openHelpCenter()">Get Help</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Success Modal -->
+    <div class="modal" id="contactSuccessModal">
+      <div class="modal-content">
+        <h3 style="color: #00ff00">✅ Message Sent Successfully!</h3>
+        <p style="margin: 1rem 0">
+          Thank you for reaching out! We've received your message and will get back to you within 24 hours.
+        </p>
+        <div style="background: #222; padding: 1rem; border-radius: 8px; margin: 1rem 0;">
+          <p><strong>Reference ID:</strong> <span id="messageId">#MSG-2025-001</span></p>
+          <p><strong>Subject:</strong> <span id="messageSubject">General Inquiry</span></p>
+        </div>
+        <p style="font-size: 0.9rem; color: #ccc">
+          You should receive a confirmation email shortly. If you don't see it, check your spam folder.
+        </p>
+        <div style="margin-top: 2rem;">
+          <button class="cta-button" onclick="closeContactModal()">
+            Continue
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-sidebar" id="cartSidebar">
+      <div class="cart-header">
+        <h3>Shopping Cart</h3>
+        <button class="close-cart" onclick="toggleCart()">✕</button>
+      </div>
+      <div class="cart-items" id="cartItems">
+        <!-- Cart items will be populated by JavaScript -->
+      </div>
+      <div class="cart-total">
+        <div style="display: flex; justify-content: space-between; margin-bottom: 1rem;">
+          <span>Total: </span>
+          <span id="cartTotal">$0.00</span>
+        </div>
+        <button class="checkout-btn" onclick="proceedToCheckout()">
+          Proceed to Checkout
+        </button>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h3>Contact</h3>
+          <p>Email: info@noirbleed.com</p>
+          <p>Phone: +1 (555) 123-4567</p>
+          <p>Address: 123 Street Art Blvd, Creative District</p>
+        </div>
+        <div class="footer-section">
+          <h3>Quick Links</h3>
+          <a href="index.html">Home</a><br />
+          <a href="shop.html">Shop</a><br />
+          <a href="about.html">About</a><br />
+          <a href="contact.html">Contact</a><br />
+        </div>
+        <div class="footer-section">
+          <h3>Customer Service</h3>
+          <a href="#">Shipping Info</a><br />
+          <a href="#">Returns & Exchanges</a><br />
+          <a href="#">Privacy Policy</a><br />
+          <a href="#">Terms of Service</a><br />
+        </div>
+        <div class="footer-section">
+          <h3>Follow Us</h3>
+          <a href="#">Instagram</a><br />
+          <a href="#">Twitter</a><br />
+          <a href="#">Facebook</a><br />
+          <a href="#">TikTok</a><br />
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 NoIrBleed. All rights reserved. | Designed with rebellion in mind.</p>
+      </div>
+    </footer>
+
+    <script src="contact.js"></script>
+  </body>
+</html>">
+                <div class="faq-question" onclick="toggleFaq(this)">
+                  <span>How long does shipping take?</span>
+                  <span class="faq-toggle">+</span>
+                </div>
+                <div class="faq-answer">
+                  <p>Standard shipping takes 5-7 business days, express shipping takes 2-3 business days, and overnight shipping takes 1 business day. All orders are processed within 1-2 business days.</p>
+                </div>
+              </div>
+              
+              <div class="faq-item">
+                <div class="faq-question" onclick="toggleFaq(this)">
+                  <span>Do you ship internationally?</span>
+                  <span class="faq-toggle">+</span>
+                </div>
+                <div class="faq-answer">
+                  <p>Yes! We ship to most countries worldwide. International shipping times vary by location, typically 7-14 business days. Customs fees may apply.</p>
+                </div>
+              </div>
+              
+              <div class="faq-item">
+                <div class="faq-question" onclick="toggleFaq(this)">
+                  <span>Can I track my order?</span>
+                  <span class="faq-toggle">+</span>
+                </div>
+                <div class="faq-answer">
+                  <p>Absolutely! Once your order ships, you'll receive a tracking number via email. You can track your package on our website or the carrier's website.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="faq-category">
+            <h3>Products & Sizing</h3>
+            <div class="faq-items">
+              <div class="faq-item">
+                <div class="faq-question" onclick="toggleFaq(this)">
+                  <span>How do I find my size?</span>
+                  <span class="faq-toggle">+</span>
+                </div>
+                <div class="faq-answer">
+                  <p>Check our detailed size guide available on every product page. We recommend measuring a similar garment you own and comparing it to our measurements.</p>
+                </div>
+              </div>
+              
+              <div class="faq-item">
+                <div class="faq-question" onclick="toggleFaq(this)">
+                  <span>Are your designs limited edition?</span>
+                  <span class="faq-toggle">+</span>
+                </div>
+                <div class="faq-answer">
+                  <p>Yes! Most of our designs are limited edition releases. Once they're gone, they're gone. We believe in exclusivity and ensuring you own something truly unique.</p>
+                </div>
+              </div>
+              
+              <div class="faq-item">
+                <div class="faq-question" onclick="toggleFaq(this)">
+                  <span>What materials do you use?</span>
+                  <span class="faq-toggle">+</span>
+                </div>
+                <div class="faq-answer">
+                  <p>We use premium cotton blends, organic materials, and sustainable inks. All our products are pre-shrunk and designed for durability and comfort.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="faq-category">
+            <h3>Returns & Exchanges</h3>
+            <div class="faq-items">
+              <div class="faq-item

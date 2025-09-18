@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Product Details - NoIrBleed</title>
+    <link rel="stylesheet" href="Style.css" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="header">
+      <nav class="nav">
+        <a href="index.html" class="logo"
+          >No<span class="highlight">I</span>rBleed</a
+        >
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="shop.html">Shop</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="nav-right">
+          <input
+            type="text"
+            class="search-box"
+            placeholder="Search products..."
+            id="searchBox"
+          />
+          <button class="cart-icon" onclick="toggleCart()">
+            🛒
+            <span class="cart-count" id="cartCount">0</span>
+          </button>
+          <button class="mobile-menu">☰</button>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Product Details Section -->
+    <section class="product-details-section">
+      <div class="container">
+        <nav class="breadcrumb">
+          <a href="index.html">Home</a> > <a href="shop.html">Shop</a> >
+          <span id="productCategory">T-Shirts</span> >
+          <span id="productName">Product Name</span>
+        </nav>
+
+        <div class="product-details">
+          <div class="product-images">
+            <div class="main-image">
+              <div class="product-image-display" id="mainProductImage">👕</div>
+              <div class="image-zoom-overlay" id="zoomOverlay"></div>
+            </div>
+            <div class="thumbnail-gallery">
+              <div class="thumbnail active">👕</div>
+              <div class="thumbnail">🎨</div>
+              <div class="thumbnail">✨</div>
+              <div class="thumbnail">🔥</div>
+            </div>
+          </div>
+
+          <div class="product-info-detailed">
+            <div class="product-badges">
+              <span class="badge limited">LIMITED EDITION</span>
+              <span class="badge new">NEW ARRIVAL</span>
+            </div>
+
+            <h1 class="product-title" id="detailProductTitle">
+              Graphic Tee #1
+            </h1>
+            <div class="product-rating">
+              <div class="stars">★★★★★</div>
+              <span class="rating-count">(127 reviews)</span>
+            </div>
+
+            <div class="price-section">
+              <span class="current-price" id="detailProductPrice">$29.99</span>
+              <span class="original-price">$39.99</span>
+              <span class="discount">25% OFF</span>
+            </div>
+
+            <div class="product-description">
+              <p>
+                Unleash your rebellious spirit with this exclusive graphic tee
+                from NoIrBleed. Crafted from premium cotton blend with our
+                signature underground artwork that speaks to the streets.
+              </p>
+              <ul class="features">
+                <li>✓ 100% Premium Cotton Blend</li>
+                <li>✓ High-Quality Screen Print</li>
+                <li>✓ Pre-Shrunk & Fade-Resistant</li>
+                <li>✓ Limited Edition Design</li>
+              </ul>
+            </div>
+
+            <div class="product-options">
+              <div class="size-selector">
+                <label>Size:</label>
+                <div class="size-options">
+                  <button class="size-btn" data-size="XS">XS</button>
+                  <button class="size-btn active" data-size="S">S</button>
+                  <button class="size-btn" data-size="M">M</button>
+                  <button class="size-btn" data-size="L">L</button>
+                  <button class="size-btn" data-size="XL">XL</button>
+                  <button class="size-btn" data-size="XXL">XXL</button>
+                </div>
+                <a href="#size-guide" class="size-guide-link">Size Guide</a>
+              </div>
+
+              <div class="color-selector">
+                <label>Color:</label>
+                <div class="color-options">
+                  <button
+                    class="color-btn active"
+                    data-color="black"
+                    style="background: #000"
+                  ></button>
+                  <button
+                    class="color-btn"
+                    data-color="white"
+                    style="background: #fff"
+                  ></button>
+                  <button
+                    class="color-btn"
+                    data-color="red"
+                    style="background: #ff0040"
+                  ></button>
+                  <button
+                    class="color-btn"
+                    data-color="gray"
+                    style="background: #666"
+                  ></button>
+                </div>
+              </div>
+
+              <div class="quantity-selector">
+                <label>Quantity:</label>
+                <div class="quantity-controls-product">
+                  <button class="qty-btn" onclick="changeQuantity(-1)">
+                    -
+                  </button>
+                  <input
+                    type="number"
+                    id="productQuantity"
+                    value="1"
+                    min="1"
+                    max="10"
+                    readonly
+                  />
+                  <button class="qty-btn" onclick="changeQuantity(1)">+</button>
+                </div>
+                <span class="stock-info">Only 8 left in stock!</span>
+              </div>
+            </div>
+
+            <div class="action-buttons">
+              <button class="add-to-cart-large" onclick="addProductToCart()">
+                🛒 Add to Cart
+              </button>
+              <button class="buy-now-btn" onclick="buyNow()">⚡ Buy Now</button>
+              <button class="wishlist-btn" onclick="toggleWishlist()">
+                ❤️ Add to Wishlist
+              </button>
+            </div>
+
+            <div class="product-meta">
+              <div class="meta-item">
+                <span>SKU:</span> <span id="productSKU">NB-2025-001</span>
+              </div>
+              <div class="meta-item">
+                <span>Category:</span>
+                <span id="productCategoryMeta">T-Shirts</span>
+              </div>
+              <div class="meta-item">
+                <span>Tags:</span>
+                <span>Streetwear, Graphic, Limited Edition</span>
+              </div>
+            </div>
+
+            <div class="shipping-info">
+              <div class="shipping-item">
+                <span class="icon">🚚</span>
+                <span>Free shipping on orders over $75</span>
+              </div>
+              <div class="shipping-item">
+                <span class="icon">↩️</span>
+                <span>30-day easy returns</span>
+              </div>
+              <div class="shipping-item">
+                <span class="icon">🛡️</span>
+                <span>Secure payment guaranteed</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Product Tabs Section -->
+    <section class="product-tabs-section">
+      <div class="container">
+        <div class="product-tabs">
+          <div class="tab-buttons">
+            <button class="tab-btn active" data-tab="description">
+              Description
+            </button>
+            <button class="tab-btn" data-tab="reviews">Reviews (127)</button>
+            <button class="tab-btn" data-tab="sizing">Size Guide</button>
+            <button class="tab-btn" data-tab="care">Care Instructions</button>
+          </div>
+
+          <div class="tab-content">
+            <div class="tab-pane active" id="description">
+              <h3>Product Description</h3>
+              <p>
+                This exclusive NoIrBleed graphic tee represents the pinnacle of
+                streetwear rebellion. Each design is meticulously crafted by
+                underground artists who understand the pulse of urban culture.
+              </p>
+              <p>
+                Made from premium cotton blend fabric that provides exceptional
+                comfort and durability, this tee features our signature screen
+                printing technique that ensures the artwork remains vibrant even
+                after countless washes.
+              </p>
+              <h4>Design Story</h4>
+              <p>
+                The artwork featured on this tee tells a story of urban
+                resilience and creative expression. Born from the streets and
+                refined in our studios, each piece carries the weight of
+                authentic street culture.
+              </p>
+            </div>
+
+            <div class="tab-pane" id="reviews">
+              <div class="reviews-section">
+                <div class="reviews-summary">
+                  <div class="rating-overview">
+                    <div class="average-rating">4.8</div>
+                    <div class="stars-large">★★★★★</div>
+                    <div class="total-reviews">Based on 127 reviews</div>
+                  </div>
+                  <div class="rating-breakdown">
+                    <div class="rating-bar">
+                      <span>5 ★</span>
+                      <div class="bar">
+                        <div class="fill" style="width: 80%"></div>
+                      </div>
+                      <span>102</span>
+                    </div>
+                    <div class="rating-bar">
+                      <span>4 ★</span>
+                      <div class="bar">
+                        <div class="fill" style="width: 15%"></div>
+                      </div>
+                      <span>19</span>
+                    </div>
+                    <div class="rating-bar">
+                      <span>3 ★</span>
+                      <div class="bar">
+                        <div class="fill" style="width: 3%"></div>
+                      </div>
+                      <span>4</span>
+                    </div>
+                    <div class="rating-bar">
+                      <span>2 ★</span>
+                      <div class="bar">
+                        <div class="fill" style="width: 1%"></div>
+                      </div>
+                      <span>1</span>
+                    </div>
+                    <div class="rating-bar">
+                      <span>1 ★</span>
+                      <div class="bar">
+                        <div class="fill" style="width: 1%"></div>
+                      </div>
+                      <span>1</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="individual-reviews">
+                  <div class="review">
+                    <div class="review-header">
+                      <div class="reviewer-info">
+                        <span class="reviewer-name">Alex K.</span>
+                        <div class="review-stars">★★★★★</div>
+                      </div>
+                      <span class="review-date">2 days ago</span>
+                    </div>
+                    <p class="review-text">
+                      Absolutely love this tee! The design is sick and the
+                      quality is top-notch. Fits perfectly and the print hasn't
+                      faded after multiple washes.
+                    </p>
+                  </div>
+
+                  <div class="review">
+                    <div class="review-header">
+                      <div class="reviewer-info">
+                        <span class="reviewer-name">Maya S.</span>
+                        <div class="review-stars">★★★★★</div>
+                      </div>
+                      <span class="review-date">1 week ago</span>
+                    </div>
+                    <p class="review-text">
+                      NoIrBleed never disappoints. This graphic tee is fire! 🔥
+                      The material feels premium and the design is exactly what
+                      I was looking for.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="tab-pane" id="sizing">
+              <div class="size-guide">
+                <h3>Size Guide</h3>
+                <table class="size-table">
+                  <thead>
+                    <tr>
+                      <th>Size</th>
+                      <th>Chest (inches)</th>
+                      <th>Length (inches)</th>
+                      <th>Shoulder (inches)</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>XS</td>
+                      <td>32-34</td>
+                      <td>26</td>
+                      <td>15</td>
+                    </tr>
+                    <tr>
+                      <td>S</td>
+                      <td>34-36</td>
+                      <td>27</td>
+                      <td>16</td>
+                    </tr>
+                    <tr>
+                      <td>M</td>
+                      <td>36-38</td>
+                      <td>28</td>
+                      <td>17</td>
+                    </tr>
+                    <tr>
+                      <td>L</td>
+                      <td>38-40</td>
+                      <td>29</td>
+                      <td>18</td>
+                    </tr>
+                    <tr>
+                      <td>XL</td>
+                      <td>40-42</td>
+                      <td>30</td>
+                      <td>19</td>
+                    </tr>
+                    <tr>
+                      <td>XXL</td>
+                      <td>42-44</td>
+                      <td>31</td>
+                      <td>20</td>
+                    </tr>
+                  </tbody>
+                </table>
+                <p class="size-note">
+                  All measurements are approximate. For best fit, we recommend
+                  measuring a similar garment you already own.
+                </p>
+              </div>
+            </div>
+
+            <div class="tab-pane" id="care">
+              <div class="care-instructions">
+                <h3>Care Instructions</h3>
+                <div class="care-grid">
+                  <div class="care-item">
+                    <span class="care-icon">🌡️</span>
+                    <div>
+                      <h4>Washing</h4>
+                      <p>Machine wash cold (30°C max) with like colors</p>
+                    </div>
+                  </div>
+                  <div class="care-item">
+                    <span class="care-icon">🌪️</span>
+                    <div>
+                      <h4>Drying</h4>
+                      <p>Tumble dry low or hang dry. Avoid direct sunlight</p>
+                    </div>
+                  </div>
+                  <div class="care-item">
+                    <span class="care-icon">🔥</span>
+                    <div>
+                      <h4>Ironing</h4>
+                      <p>
+                        Iron inside out on low heat. Avoid ironing directly on
+                        print
+                      </p>
+                    </div>
+                  </div>
+                  <div class="care-item">
+                    <span class="care-icon">🚫</span>
+                    <div>
+                      <h4>Don't</h4>
+                      <p>Do not bleach, dry clean, or use fabric softener</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Related Products -->
+    <section class="related-products">
+      <div class="container">
+        <h2 class="section-title">You May Also Like</h2>
+        <div class="related-grid" id="relatedProducts">
+          <!-- Related products will be populated by JavaScript -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-sidebar" id="cartSidebar">
+      <div class="cart-header">
+        <h3>Shopping Cart</h3>
+        <button class="close-cart" onclick="toggleCart()">✕</button>
+      </div>
+      <div class="cart-items" id="cartItems">
+        <!-- Cart items will be populated by JavaScript -->
+      </div>
+      <div class="cart-total">
+        <div
+          style="
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 1rem;
+          "
+        >
+          <span>Total: </span>
+          <span id="cartTotal">$0.00</span>
+        </div>
+        <button class="checkout-btn" onclick="proceedToCheckout()">
+          Proceed to Checkout
+        </button>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h3>Contact</h3>
+          <p>Email: info@noirbleed.com</p>
+          <p>Phone: +1 (555) 123-4567</p>
+          <p>Address: 123 Street Art Blvd, Creative District</p>
+        </div>
+        <div class="footer-section">
+          <h3>Quick Links</h3>
+          <a href="index.html">Home</a><br />
+          <a href="shop.html">Shop</a><br />
+          <a href="about.html">About</a><br />
+          <a href="contact.html">Contact</a><br />
+        </div>
+        <div class="footer-section">
+          <h3>Customer Service</h3>
+          <a href="#">Shipping Info</a><br />
+          <a href="#">Returns & Exchanges</a><br />
+          <a href="#">Privacy Policy</a><br />
+          <a href="#">Terms of Service</a><br />
+        </div>
+        <div class="footer-section">
+          <h3>Follow Us</h3>
+          <a href="#">Instagram</a><br />
+          <a href="#">Twitter</a><br />
+          <a href="#">Facebook</a><br />
+          <a href="#">TikTok</a><br />
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>
+          &copy; 2025 NoIrBleed. All rights reserved. | Designed with rebellion
+          in mind.
+        </p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

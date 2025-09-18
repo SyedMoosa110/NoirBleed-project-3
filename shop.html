@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shop - NoIrBleed Collection</title>
+    <link rel="stylesheet" href="Style.css" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="header">
+      <nav class="nav">
+        <a href="index.html" class="logo"
+          >No<span class="highlight">I</span>rBleed</a
+        >
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="shop.html" class="active">Shop</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="nav-right">
+          <input
+            type="text"
+            class="search-box"
+            placeholder="Search products..."
+            id="searchBox"
+          />
+          <button class="cart-icon" onclick="toggleCart()">
+            🛒
+            <span class="cart-count" id="cartCount">0</span>
+          </button>
+          <button class="mobile-menu">☰</button>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Shop Hero Section -->
+    <section class="shop-hero">
+      <div class="shop-hero-content">
+        <h1>Streetwear <span class="accent">Collection</span></h1>
+        <p>Discover our complete range of exclusive graphic apparel</p>
+        <div class="hero-stats">
+          <div class="stat">
+            <span class="stat-number">200+</span>
+            <span class="stat-label">Unique Designs</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number">50K+</span>
+            <span class="stat-label">Happy Customers</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number">100%</span>
+            <span class="stat-label">Premium Quality</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Filters and Sorting Section -->
+    <section class="shop-controls">
+      <div class="container">
+        <div class="shop-toolbar">
+          <div class="filter-controls">
+            <button class="filter-toggle" id="filterToggle">🔍 Filters</button>
+            <div class="active-filters" id="activeFilters">
+              <!-- Active filters will appear here -->
+            </div>
+          </div>
+
+          <div class="sort-controls">
+            <label for="sortSelect">Sort by:</label>
+            <select id="sortSelect" class="sort-select">
+              <option value="featured">Featured</option>
+              <option value="newest">Newest First</option>
+              <option value="price-low">Price: Low to High</option>
+              <option value="price-high">Price: High to Low</option>
+              <option value="popularity">Most Popular</option>
+            </select>
+
+            <div class="view-toggle">
+              <button class="view-btn active" data-view="grid">⚏</button>
+              <button class="view-btn" data-view="list">☰</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Main Shop Content -->
+    <section class="shop-main">
+      <div class="container">
+        <div class="shop-layout">
+          <!-- Sidebar Filters -->
+          <div class="shop-sidebar" id="shopSidebar">
+            <div class="filter-section">
+              <h3>Categories</h3>
+              <div class="filter-group">
+                <label class="filter-option">
+                  <input type="checkbox" name="category" value="all" checked />
+                  <span class="checkmark"></span>
+                  All Items <span class="count">(200)</span>
+                </label>
+                <label class="filter-option">
+                  <input type="checkbox" name="category" value="tshirts" />
+                  <span class="checkmark"></span>
+                  T-Shirts <span class="count">(100)</span>
+                </label>
+                <label class="filter-option">
+                  <input type="checkbox" name="category" value="hoodies" />
+                  <span class="checkmark"></span>
+                  Hoodies <span class="count">(50)</span>
+                </label>
+                <label class="filter-option">
+                  <input type="checkbox" name="category" value="crop-hoodies" />
+                  <span class="checkmark"></span>
+                  Crop Hoodies <span class="count">(50)</span>
+                </label>
+              </div>
+            </div>
+
+            <div class="filter-section">
+              <h3>Price Range</h3>
+              <div class="price-filter">
+                <div class="price-inputs">
+                  <input
+                    type="number"
+                    id="priceMin"
+                    placeholder="Min"
+                    min="0"
+                  />
+                  <span>-</span>
+                  <input
+                    type="number"
+                    id="priceMax"
+                    placeholder="Max"
+                    min="0"
+                  />
+                </div>
+                <div class="price-range-slider">
+                  <input
+                    type="range"
+                    id="priceSlider"
+                    min="0"
+                    max="200"
+                    value="100"
+                  />
+                </div>
+              </div>
+            </div>
+
+            <div class="filter-section">
+              <h3>Size</h3>
+              <div class="filter-group size-filter">
+                <label class="size-option">
+                  <input type="checkbox" name="size" value="xs" />
+                  <span class="size-label">XS</span>
+                </label>
+                <label class="size-option">
+                  <input type="checkbox" name="size" value="s" />
+                  <span class="size-label">S</span>
+                </label>
+                <label class="size-option">
+                  <input type="checkbox" name="size" value="m" />
+                  <span class="size-label">M</span>
+                </label>
+                <label class="size-option">
+                  <input type="checkbox" name="size" value="l" />
+                  <span class="size-label">L</span>
+                </label>
+                <label class="size-option">
+                  <input type="checkbox" name="size" value="xl" />
+                  <span class="size-label">XL</span>
+                </label>
+                <label class="size-option">
+                  <input type="checkbox" name="size" value="xxl" />
+                  <span class="size-label">XXL</span>
+                </label>
+              </div>
+            </div>
+
+            <div class="filter-section">
+              <h3>Color</h3>
+              <div class="filter-group color-filter">
+                <label class="color-option">
+                  <input type="checkbox" name="color" value="black" />
+                  <span class="color-swatch" style="background: #000"></span>
+                  Black
+                </label>
+                <label class="color-option">
+                  <input type="checkbox" name="color" value="white" />
+                  <span
+                    class="color-swatch"
+                    style="background: #fff; border: 1px solid #333"
+                  ></span>
+                  White
+                </label>
+                <label class="color-option">
+                  <input type="checkbox" name="color" value="red" />
+                  <span class="color-swatch" style="background: #ff0040"></span>
+                  Red
+                </label>
+                <label class="color-option">
+                  <input type="checkbox" name="color" value="gray" />
+                  <span class="color-swatch" style="background: #666"></span>
+                  Gray
+                </label>
+              </div>
+            </div>
+
+            <div class="filter-section">
+              <h3>Features</h3>
+              <div class="filter-group">
+                <label class="filter-option">
+                  <input type="checkbox" name="feature" value="limited" />
+                  <span class="checkmark"></span>
+                  Limited Edition
+                </label>
+                <label class="filter-option">
+                  <input type="checkbox" name="feature" value="new" />
+                  <span class="checkmark"></span>
+                  New Arrivals
+                </label>
+                <label class="filter-option">
+                  <input type="checkbox" name="feature" value="sale" />
+                  <span class="checkmark"></span>
+                  On Sale
+                </label>
+              </div>
+            </div>
+
+            <div class="filter-actions">
+              <button class="clear-filters" onclick="clearAllFilters()">
+                Clear All
+              </button>
+              <button class="apply-filters" onclick="applyFilters()">
+                Apply Filters
+              </button>
+            </div>
+          </div>
+
+          <!-- Products Grid -->
+          <div class="shop-products">
+            <div class="products-header">
+              <div class="results-info">
+                <span id="resultsCount">Showing 1-12 of 200 products</span>
+              </div>
+            </div>
+
+            <div class="product-grid-shop" id="shopProductGrid">
+              <!-- Products will be generated by JavaScript -->
+            </div>
+
+            <div class="pagination" id="pagination">
+              <button class="page-btn" disabled>← Previous</button>
+              <button class="page-btn active">1</button>
+              <button class="page-btn">2</button>
+              <button class="page-btn">3</button>
+              <span class="page-dots">...</span>
+              <button class="page-btn">17</button>
+              <button class="page-btn">Next →</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Collections -->
+    <section class="featured-collections">
+      <div class="container">
+        <h2 class="section-title">Featured Collections</h2>
+        <div class="collection-grid">
+          <div class="collection-card">
+            <div class="collection-image">🔥</div>
+            <div class="collection-info">
+              <h3>Fire Collection</h3>
+              <p>Bold designs that ignite passion</p>
+              <a href="#" class="collection-link">Explore Collection →</a>
+            </div>
+          </div>
+          <div class="collection-card">
+            <div class="collection-image">⚡</div>
+            <div class="collection-info">
+              <h3>Electric Series</h3>
+              <p>High-energy street vibes</p>
+              <a href="#" class="collection-link">Explore Collection →</a>
+            </div>
+          </div>
+          <div class="collection-card">
+            <div class="collection-image">🌙</div>
+            <div class="collection-info">
+              <h3>Night Vision</h3>
+              <p>Dark aesthetics for night owls</p>
+              <a href="#" class="collection-link">Explore Collection →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter Signup -->
+    <section class="newsletter-section">
+      <div class="container">
+        <div class="newsletter-content">
+          <h2>Stay Updated</h2>
+          <p>
+            Get notified about new drops, exclusive designs, and special offers
+          </p>
+          <form class="newsletter-form" id="newsletterForm">
+            <input type="email" placeholder="Enter your email" required />
+            <button type="submit" class="cta-button">Subscribe</button>
+          </form>
+          <p class="newsletter-note">No spam, just pure streetwear updates.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-sidebar" id="cartSidebar">
+      <div class="cart-header">
+        <h3>Shopping Cart</h3>
+        <button class="close-cart" onclick="toggleCart()">✕</button>
+      </div>
+      <div class="cart-items" id="cartItems">
+        <!-- Cart items will be populated by JavaScript -->
+      </div>
+      <div class="cart-total">
+        <div
+          style="
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 1rem;
+          "
+        >
+          <span>Total: </span>
+          <span id="cartTotal">$0.00</span>
+        </div>
+        <button class="checkout-btn" onclick="proceedToCheckout()">
+          Proceed to Checkout
+        </button>
+      </div>
+    </div>
+
+    <!-- Quick View Modal -->
+    <div class="modal" id="quickViewModal">
+      <div class="modal-content quick-view-content">
+        <button class="close-modal" onclick="closeQuickView()">✕</button>
+        <div class="quick-view-product">
+          <div class="quick-view-image">
+            <div class="product-image-display" id="quickViewImage">👕</div>
+          </div>
+          <div class="quick-view-info">
+            <h3 id="quickViewTitle">Product Name</h3>
+            <div class="quick-view-price" id="quickViewPrice">$29.99</div>
+            <div class="quick-view-description">
+              <p>Quick product description goes here...</p>
+            </div>
+            <div class="quick-view-options">
+              <div class="size-selector-small">
+                <label>Size:</label>
+                <select id="quickViewSize">
+                  <option>S</option>
+                  <option>M</option>
+                  <option>L</option>
+                  <option>XL</option>
+                </select>
+              </div>
+            </div>
+            <div class="quick-view-actions">
+              <button class="add-to-cart-quick" onclick="addQuickToCart()">
+                Add to Cart
+              </button>
+              <button class="view-full-product" onclick="viewFullProduct()">
+                View Full Details
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h3>Contact</h3>
+          <p>Email: info@noirbleed.com</p>
+          <p>Phone: +1 (555) 123-4567</p>
+          <p>Address: 123 Street Art Blvd, Creative District</p>
+        </div>
+        <div class="footer-section">
+          <h3>Quick Links</h3>
+          <a href="index.html">Home</a><br />
+          <a href="shop.html">Shop</a><br />
+          <a href="about.html">About</a><br />
+          <a href="contact.html">Contact</a><br />
+        </div>
+        <div class="footer-section">
+          <h3>Customer Service</h3>
+          <a href="#">Shipping Info</a><br />
+          <a href="#">Returns & Exchanges</a><br />
+          <a href="#">Privacy Policy</a><br />
+          <a href="#">Terms of Service</a><br />
+        </div>
+        <div class="footer-section">
+          <h3>Follow Us</h3>
+          <a href="#">Instagram</a><br />
+          <a href="#">Twitter</a><br />
+          <a href="#">Facebook</a><br />
+          <a href="#">TikTok</a><br />
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>
+          &copy; 2025 NoIrBleed. All rights reserved. | Designed with rebellion
+          in mind.
+        </p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

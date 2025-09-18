@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About - NoIrBleed Story</title>
+    <link rel="stylesheet" href="Style.css" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="header">
+      <nav class="nav">
+        <a href="index.html" class="logo"
+          >No<span class="highlight">I</span>rBleed</a
+        >
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="shop.html">Shop</a></li>
+          <li><a href="about.html" class="active">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="nav-right">
+          <input
+            type="text"
+            class="search-box"
+            placeholder="Search products..."
+            id="searchBox"
+          />
+          <button class="cart-icon" onclick="toggleCart()">
+            🛒
+            <span class="cart-count" id="cartCount">0</span>
+          </button>
+          <button class="mobile-menu">☰</button>
+        </div>
+      </nav>
+    </header>
+
+    <!-- About Hero Section -->
+    <section class="about-hero">
+      <div class="about-hero-content">
+        <h1>Our <span class="accent">Story</span></h1>
+        <p class="hero-subtitle">Born from rebellion, crafted with passion</p>
+      </div>
+      <div class="hero-overlay"></div>
+    </section>
+
+    <!-- Brand Story Section -->
+    <section class="brand-story">
+      <div class="container">
+        <div class="story-content">
+          <div class="story-text">
+            <h2>The Birth of NoIrBleed</h2>
+            <p class="lead">
+              In the underground tunnels of urban creativity, where street art
+              meets high fashion, NoIrBleed was born from a simple belief:
+              clothing should be more than fabric – it should be a statement, a
+              rebellion, a piece of wearable art.
+            </p>
+
+            <p>
+              Founded in 2020 by a collective of underground artists, designers,
+              and streetwear enthusiasts, NoIrBleed emerged from the shadows to
+              challenge the conventional fashion industry. We saw a world
+              saturated with mass-produced, soulless clothing, and we decided to
+              bleed our creativity onto every thread.
+            </p>
+
+            <p>
+              Our name "NoIrBleed" represents the darkness (Noir) from which we
+              draw inspiration, and the passion (Bleed) with which we create.
+              Every design tells a story, every piece carries the weight of
+              authentic street culture, and every stitch is a testament to our
+              commitment to quality and creativity.
+            </p>
+          </div>
+          <div class="story-visual">
+            <div class="story-image">🎨</div>
+            <div class="story-quote">
+              <blockquote>
+                "We don't just make clothes. We bleed art onto fabric and give
+                it life."
+              </blockquote>
+              <cite>- Founder Collective</cite>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Mission & Values -->
+    <section class="mission-values">
+      <div class="container">
+        <div class="values-grid">
+          <div class="value-card">
+            <div class="value-icon">🎯</div>
+            <h3>Our Mission</h3>
+            <p>
+              To revolutionize streetwear by creating limited-edition,
+              artist-designed apparel that empowers individuals to express their
+              authentic selves and stand out from the crowd.
+            </p>
+          </div>
+
+          <div class="value-card">
+            <div class="value-icon">💎</div>
+            <h3>Quality First</h3>
+            <p>
+              Every piece is crafted using premium materials and cutting-edge
+              printing techniques. We believe in creating clothing that not only
+              looks incredible but stands the test of time.
+            </p>
+          </div>
+
+          <div class="value-card">
+            <div class="value-icon">🎨</div>
+            <h3>Artist Collaboration</h3>
+            <p>
+              We work exclusively with underground and emerging artists,
+              providing them a platform to showcase their work while ensuring
+              every design is completely unique and authentic.
+            </p>
+          </div>
+
+          <div class="value-card">
+            <div class="value-icon">🌍</div>
+            <h3>Sustainable Practices</h3>
+            <p>
+              We're committed to responsible production, using eco-friendly
+              materials and ethical manufacturing processes. Fashion shouldn't
+              cost the earth.
+            </p>
+          </div>
+
+          <div class="value-card">
+            <div class="value-icon">🤝</div>
+            <h3>Community Driven</h3>
+            <p>
+              Our community isn't just customers – they're co-creators. We
+              listen, learn, and evolve based on the feedback and inspiration
+              from our streetwear family.
+            </p>
+          </div>
+
+          <div class="value-card">
+            <div class="value-icon">⚡</div>
+            <h3>Limited Editions</h3>
+            <p>
+              Exclusivity isn't just about rarity – it's about owning a piece of
+              art. Our limited drops ensure you're wearing something truly
+              special and unique.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="team-section">
+      <div class="container">
+        <h2 class="section-title">The Collective</h2>
+        <p class="section-subtitle">Meet the rebels behind the brand</p>
+
+        <div class="team-grid">
+          <div class="team-member">
+            <div class="member-image">👨‍🎨</div>
+            <div class="member-info">
+              <h3>Alex Rivera</h3>
+              <p class="member-role">Creative Director & Founder</p>
+              <p class="member-bio">
+                Former street artist turned fashion visionary. Alex brings 15
+                years of underground art experience to every NoIrBleed design.
+              </p>
+              <div class="member-social">
+                <a href="#">📷</a>
+                <a href="#">🐦</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="team-member">
+            <div class="member-image">👩‍💼</div>
+            <div class="member-info">
+              <h3>Maya Chen</h3>
+              <p class="member-role">Brand Strategist</p>
+              <p class="member-bio">
+                Fashion industry veteran with a passion for authentic streetwear
+                culture. Maya ensures every piece tells the right story.
+              </p>
+              <div class="member-social">
+                <a href="#">💼</a>
+                <a href="#">📷</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="team-member">
+            <div class="member-image">👨‍🎤</div>
+            <div class="member-info">
+              <h3>Jordan Blake</h3>
+              <p class="member-role">Head of Design</p>
+              <p class="member-bio">
+                Graphic design mastermind who transforms raw creativity into
+                wearable masterpieces. Jordan's work speaks volumes.
+              </p>
+              <div class="member-social">
+                <a href="#">🎨</a>
+                <a href="#">🐦</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="team-member">
+            <div class="member-image">👩‍🏭</div>
+            <div class="member-info">
+              <h3>Sam Torres</h3>
+              <p class="member-role">Quality & Production</p>
+              <p class="member-bio">
+                Ensures every piece meets our impossibly high standards. Sam's
+                attention to detail is what makes NoIrBleed premium.
+              </p>
+              <div class="member-social">
+                <a href="#">💼</a>
+                <a href="#">📷</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="process-section">
+      <div class="container">
+        <h2 class="section-title">How We Create</h2>
+        <div class="process-timeline">
+          <div class="process-step">
+            <div class="step-number">01</div>
+            <div class="step-content">
+              <h3>Inspiration</h3>
+              <p>
+                We draw inspiration from street culture, underground art, music,
+                and the raw energy of urban life. Every design starts with a
+                story.
+              </p>
+            </div>
+          </div>
+
+          <div class="process-step">
+            <div class="step-number">02</div>
+            <div class="step-content">
+              <h3>Artist Collaboration</h3>
+              <p>
+                We partner with talented underground artists, giving them
+                creative freedom while ensuring each design fits our brand
+                aesthetic.
+              </p>
+            </div>
+          </div>
+
+          <div class="process-step">
+            <div class="step-number">03</div>
+            <div class="step-content">
+              <h3>Design & Refinement</h3>
+              <p>
+                Multiple iterations, color testing, and meticulous attention to
+                detail ensure every design is perfect before production.
+              </p>
+            </div>
+          </div>
+
+          <div class="process-step">
+            <div class="step-number">04</div>
+            <div class="step-content">
+              <h3>Premium Production</h3>
+              <p>
+                Using only the finest materials and advanced printing
+                techniques, we bring each design to life with uncompromising
+                quality.
+              </p>
+            </div>
+          </div>
+
+          <div class="process-step">
+            <div class="step-number">05</div>
+            <div class="step-content">
+              <h3>Limited Release</h3>
+              <p>
+                Each design is released in limited quantities, ensuring
+                exclusivity and making every piece a collector's item.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats-section">
+      <div class="container">
+        <div class="stats-grid">
+          <div class="stat-card">
+            <div class="stat-number">50K+</div>
+            <div class="stat-label">Happy Customers</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number">200+</div>
+            <div class="stat-label">Unique Designs</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number">95%</div>
+            <div class="stat-label">Customer Satisfaction</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number">25+</div>
+            <div class="stat-label">Artist Partners</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sustainability Section -->
+    <section class="sustainability-section">
+      <div class="container">
+        <div class="sustainability-content">
+          <div class="sustainability-text">
+            <h2>Sustainable <span class="accent">Future</span></h2>
+            <p class="lead">
+              Fashion with a conscience. We believe looking good shouldn't come
+              at the cost of our planet.
+            </p>
+
+            <div class="sustainability-points">
+              <div class="sustainability-point">
+                <div class="point-icon">♻️</div>
+                <div class="point-text">
+                  <h4>Eco-Friendly Materials</h4>
+                  <p>
+                    We use organic cotton, recycled polyester, and sustainable
+                    inks in our production process.
+                  </p>
+                </div>
+              </div>
+
+              <div class="sustainability-point">
+                <div class="point-icon">🏭</div>
+                <div class="point-text">
+                  <h4>Ethical Manufacturing</h4>
+                  <p>
+                    All our products are manufactured in facilities that meet
+                    strict ethical and environmental standards.
+                  </p>
+                </div>
+              </div>
+
+              <div class="sustainability-point">
+                <div class="point-icon">📦</div>
+                <div class="point-text">
+                  <h4>Minimal Packaging</h4>
+                  <p>
+                    Our packaging is 100% recyclable and designed to minimize
+                    environmental impact while protecting your order.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="sustainability-visual">
+            <div class="sustainability-image">🌱</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="cta-section">
+      <div class="container">
+        <div class="cta-content">
+          <h2>Ready to Join the Movement?</h2>
+          <p>
+            Experience streetwear that tells your story. Browse our collection
+            and find your next statement piece.
+          </p>
+          <div class="cta-buttons">
+            <a href="shop.html" class="cta-button">Shop Collection</a>
+            <a href="contact.html" class="cta-button-outline">Get in Touch</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-sidebar" id="cartSidebar">
+      <div class="cart-header">
+        <h3>Shopping Cart</h3>
+        <button class="close-cart" onclick="toggleCart()">✕</button>
+      </div>
+      <div class="cart-items" id="cartItems">
+        <!-- Cart items will be populated by JavaScript -->
+      </div>
+      <div class="cart-total">
+        <div
+          style="
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 1rem;
+          "
+        >
+          <span>Total: </span>
+          <span id="cartTotal">$0.00</span>
+        </div>
+        <button class="checkout-btn" onclick="proceedToCheckout()">
+          Proceed to Checkout
+        </button>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h3>Contact</h3>
+          <p>Email: info@noirbleed.com</p>
+          <p>Phone: +1 (555) 123-4567</p>
+          <p>Address: 123 Street Art Blvd, Creative District</p>
+        </div>
+        <div class="footer-section">
+          <h3>Quick Links</h3>
+          <a href="index.html">Home</a><br />
+          <a href="shop.html">Shop</a><br />
+          <a href="about.html">About</a><br />
+          <a href="contact.html">Contact</a><br />
+        </div>
+        <div class="footer-section">
+          <h3>Customer Service</h3>
+          <a href="#">Shipping Info</a><br />
+          <a href="#">Returns & Exchanges</a><br />
+          <a href="#">Privacy Policy</a><br />
+          <a href="#">Terms of Service</a><br />
+        </div>
+        <div class="footer-section">
+          <h3>Follow Us</h3>
+          <a href="#">Instagram</a><br />
+          <a href="#">Twitter</a><br />
+          <a href="#">Facebook</a><br />
+          <a href="#">TikTok</a><br />
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>
+          &copy; 2025 NoIrBleed. All rights reserved. | Designed with rebellion
+          in mind.
+        </p>
+      </div>
+    </footer>
+
+    <script src="about.js"></script>
+  </body>
+</html>
